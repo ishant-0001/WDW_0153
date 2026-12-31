@@ -71,7 +71,7 @@ body {
 }
 
 /* Tablet and desktop */
-@media (min-width: 769px) {
+@media (min-width: 969px) {
   .navbar {
     flex-wrap: nowrap;
   }
