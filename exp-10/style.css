@@ -37,7 +37,7 @@ body {
   display: none;
   flex-direction: column;
   order: 4;
-  width: calc(100% + 3rem);
+  width: calc(10% + 3rem);
   list-style: none;
   margin: 0 -1.5rem;
   padding: 0.5rem 1.5rem;
