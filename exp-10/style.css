@@ -67,7 +67,7 @@ body {
 
 .links a:hover,
 .actions a:hover {
-  color: green;
+  color: #ffcc00;
 }
 
 /* Tablet and desktop */
